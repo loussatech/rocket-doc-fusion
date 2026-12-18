@@ -1,6 +1,6 @@
 # Rocket Doc Fusion
 
-Brique du Middleware Rocket. Socle commun : [rocket-core](https://github.com/fayouz/rocket-core) (bundle Symfony `rocket/core-bundle` + layer Nuxt `@rocket/core`), à lire avant de modifier les comptes, le SSO, les applications, le tableau de bord ou la mise en page : ce code n’est pas ici.
+Brique du Middleware Rocket. Socle commun : [rocket-core](https://github.com/loussatech/rocket-core) (bundle Symfony `rocket/core-bundle` + layer Nuxt `@rocket/core`), à lire avant de modifier les comptes, le SSO, les applications, le tableau de bord ou la mise en page : ce code n’est pas ici.
 
 ## Repères
 - `app_id` `doc-fusion`, jetons d’application `rda_…`, client suite `rocket-doc-fusion`, ports front 3400 · api 8400 · docs 3401 · ONLYOFFICE 8480.

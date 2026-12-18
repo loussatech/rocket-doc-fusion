@@ -1,6 +1,6 @@
 # Rocket Doc Fusion
 
-Fusion de modèles Word avec vos données, depuis le navigateur ou depuis vos applications : variables et lignes de tableau répétées dans des modèles **DOCX**, fusion par **ONLYOFFICE Docs** (Document Builder), relecture et retouche dans l’éditeur ONLYOFFICE avec des versions, conversion en **PDF**. Brique du Middleware Rocket, sur la même stack que [Rocket Mailer](https://github.com/fayouz/rocket-mailer), [Rocket Auth](https://github.com/fayouz/rocket-auth), [Rocket Cloud](https://github.com/fayouz/rocket-cloud) et [Rocket Print](https://github.com/fayouz/rocket-print). Rocket Dispatch, l’application de publipostage, l’utilise par son API et son éditeur embarqué.
+Fusion de modèles Word avec vos données, depuis le navigateur ou depuis vos applications : variables et lignes de tableau répétées dans des modèles **DOCX**, fusion par **ONLYOFFICE Docs** (Document Builder), relecture et retouche dans l’éditeur ONLYOFFICE avec des versions, conversion en **PDF**. Brique du Middleware Rocket, sur la même stack que [Rocket Mailer](https://github.com/loussatech/rocket-mailer), [Rocket Auth](https://github.com/loussatech/rocket-auth), [Rocket Cloud](https://github.com/loussatech/rocket-cloud) et [Rocket Print](https://github.com/loussatech/rocket-print). Rocket Dispatch, l’application de publipostage, l’utilise par son API et son éditeur embarqué.
 
 | Dossier | Stack |
 |---|---|
@@ -9,7 +9,7 @@ Fusion de modèles Word avec vos données, depuis le navigateur ou depuis vos ap
 | `docs/` | Site de documentation (Nuxt UI + Nuxt Content), avec le changelog sur `/changelog` : `cd docs && npm install && npm run dev`, puis http://localhost:3001 |
 | `compose.yaml` | PostgreSQL, API, worker, front et **ONLYOFFICE Docs** (`onlyoffice/documentserver:9.4.0.1`, édition Community par défaut) |
 
-Le socle commun (comptes, LDAP, SSO, applications, tableau de bord, mises à jour, modes autonome et suite) vient de **[rocket-core](https://github.com/fayouz/rocket-core)** : le bundle Symfony `rocket/core-bundle` (Composer) et le layer Nuxt `@rocket/core` (npm). Pour travailler sur les deux à la fois : `ROCKET_CORE_LAYER=../../rocket-core/nuxt npm run dev` côté front, et un dépôt `path` Composer côté backend.
+Le socle commun (comptes, LDAP, SSO, applications, tableau de bord, mises à jour, modes autonome et suite) vient de **[rocket-core](https://github.com/loussatech/rocket-core)** : le bundle Symfony `rocket/core-bundle` (Composer) et le layer Nuxt `@rocket/core` (npm). Pour travailler sur les deux à la fois : `ROCKET_CORE_LAYER=../../rocket-core/nuxt npm run dev` côté front, et un dépôt `path` Composer côté backend.
 
 ## Démarrage rapide
 
@@ -93,7 +93,7 @@ curl -X POST https://fusion.exemple.com/api/documents \
 
 `.github/workflows/ci.yml` :
 - à chaque push et pull request : lint du container, validation du schéma Doctrine, PHPUnit, puis ESLint, typecheck et build du front et de la documentation ; la démo complète est lancée avec ONLYOFFICE, et on y fusionne, convertit en PDF et ouvre l’éditeur (`.github/demo-scenarios.sh`) ;
-- sur `main`, `develop` et les tags `v*` : images `ghcr.io/fayouz/rocket-doc-fusion-api` et `ghcr.io/fayouz/rocket-doc-fusion-front`.
+- sur `main`, `develop` et les tags `v*` : images `ghcr.io/loussatech/rocket-doc-fusion-api` et `ghcr.io/loussatech/rocket-doc-fusion-front`.
 
 Le worker utilise l’image API avec `php bin/console messenger:consume async scheduler_default`.
 

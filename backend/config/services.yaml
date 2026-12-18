@@ -8,7 +8,7 @@ parameters:
     env(ONLYOFFICE_JWT_SECRET): ''
     env(ONLYOFFICE_CALLBACK_URL): 'http://localhost:8400'
     env(ONLYOFFICE_LICENSE_PATH): '%env(DATA_DIR)%/onlyoffice/license.lic'
-    env(UPDATE_REPOSITORY): 'fayouz/rocket-doc-fusion'
+    env(UPDATE_REPOSITORY): 'loussatech/rocket-doc-fusion'
 
 services:
     _defaults:
