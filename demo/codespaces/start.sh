@@ -7,7 +7,7 @@ APP_NAME="Rocket Doc Fusion"
 FRONT_PORT=3400
 DOCS_PORT=3401
 ONLYOFFICE_PORT=8480
-REPOSITORY=fayouz/rocket-doc-fusion
+REPOSITORY=loussatech/rocket-doc-fusion
 
 if [ -n "${CODESPACE_NAME:-}" ]; then
   public_url() { echo "https://${CODESPACE_NAME}-$1.${GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN}"; }

@@ -7,6 +7,6 @@ export default defineAppConfig({
   },
   site: {
     title: 'Rocket Doc Fusion',
-    repository: 'https://github.com/fayouz/rocket-doc-fusion',
+    repository: 'https://github.com/loussatech/rocket-doc-fusion',
   },
 })

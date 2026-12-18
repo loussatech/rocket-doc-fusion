@@ -19,3 +19,7 @@ Première version de Rocket Doc Fusion, la brique de fusion documentaire du Midd
 - **API** : `POST /api/documents` (multipart : modèle, valeurs JSON, nom ; `202`), `GET /api/documents` (filtres, tri, pagination), `GET` et `DELETE /api/documents/{id}`, `GET` et `PUT /api/documents/{id}/content`, `GET /api/documents/{id}/editor`, `POST /api/documents/{id}/force-save`, `GET /api/documents/settings`, et `/api/admin/onlyoffice` pour les administrateurs. Les applications fusionnent au nom d’un utilisateur (`rda_…` et `X-Impersonate-User`, ou jeton Rocket Auth en mode suite).
 - **Démo** : ONLYOFFICE, un document d’Alice fusionné depuis le modèle d’exemple, une application de démo qui fusionne en son nom ; Codespaces (4 cœurs, 16 Go) avec le port de l’éditeur. La CI fusionne, convertit en PDF et ouvre l’éditeur sur la démo.
 - **Socle commun Rocket**, partagé avec Rocket Mailer, Rocket Auth, Rocket Cloud et Rocket Print : configuration initiale, comptes locaux, LDAP et SSO (OpenID Connect, Rocket Auth), serveurs d’authentification, applications externes et impersonation, tableau de bord extensible, sondes de santé, version et mises à jour (Docker, serveur sans Docker, manuelle), modes autonome et suite, déconnexion depuis Rocket Auth (back-channel logout).
+
+### Modifié
+
+- Dépôts et images sous l'organisation loussatech.
